@@ -17,9 +17,42 @@ html, body {
 
 #sidebar {
   grid-row: 1 / span 2;
+  padding: 20px;
   background-color: turquoise;
-  
+  color: white;
+  font-size: 20px;
+  line-height: 1.8;
+}
 
+#sidebar h1 {
+  font-size: 32px;
+}
+
+#sidebar li {
+  list-style: none;
+}
+
+#sidebar a {
+  color: white;
+  text-decoration: none;
+}
+
+#sidebar .logo {
+  margin-bottom: 50px;
+}
+
+#sidebar ul {
+  margin-bottom: 30px;
+}
+
+#sidebar .logo {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+#sidebar li {
+  display: grid;
+  grid-template-columns: 50px 1fr;
 }
 
 #header {
