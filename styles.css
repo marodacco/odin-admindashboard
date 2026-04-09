@@ -50,13 +50,57 @@ html, body {
   grid-template-columns: 50px 1fr;
 }
 
-#sidebar li {
-  display: grid;
-  grid-template-columns: 50px 1fr;
-}
-
 #header {
   background-color: white;
+  padding: 20px 40px;
+  display: grid;
+  grid-template-columns: 60% 40%;
+  grid-template-rows: 1fr 1fr;
+  gap: 30px;
+}
+
+#header .search {
+  display: grid;
+  grid-template-columns: 40px 1fr ;
+}
+
+#header .search input {
+  padding: 0.5em;
+  height: 2rem;
+  background-color: lightgrey;
+  border: none;
+  border-radius: 1rem;
+}
+
+#header .yours {
+  text-align: right;
+}
+
+#header .greeting {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  grid-template-rows: 40% 60%;
+}
+
+#header .greeting .icon {
+  grid-row: 1 / span 2;
+}
+
+#header .greeting .smalltext {
+  font-size: small;
+}
+
+#header .buttons {
+  text-align: right;
+}
+
+#header .buttons button {
+  background-color: turquoise;
+  color: white;
+  border: none;
+  width: 5rem;
+  padding: 8px;
+  border-radius: 2.5rem;
 }
 
 #main {
