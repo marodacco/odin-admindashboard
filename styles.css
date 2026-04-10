@@ -9,11 +9,13 @@ html, body {
 }
 
 #container {
+  background-color: lightgrey;
   display: grid;
   height: 100%;
   grid-template-columns: 300px 1fr;
   grid-template-rows: 180px 1fr;
 }
+
 
 #sidebar {
   grid-row: 1 / span 2;
@@ -50,13 +52,16 @@ html, body {
   grid-template-columns: 50px 1fr;
 }
 
+
 #header {
   background-color: white;
   padding: 20px 40px;
+  margin-bottom: 20px;
   display: grid;
-  grid-template-columns: 60% 40%;
+  grid-template-columns: 3fr 2fr;
   grid-template-rows: 1fr 1fr;
   gap: 30px;
+  box-shadow: 0 2px 2px #999999
 }
 
 #header .search {
@@ -101,8 +106,52 @@ html, body {
   width: 5rem;
   padding: 8px;
   border-radius: 2.5rem;
+  margin-right: 15px;
 }
+
+#header .buttons button:last-of-type {
+  margin-right: 0;
+}
+
 
 #main {
   background-color: lightgray;
+  padding: 0 20px 50px 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+}
+
+#main .project-container h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+#main .projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(auto-fit, 1fr);
+  gap: 10px;
+}
+
+#main .projects > div {
+  background-color: white;
+  min-height: 200px;
+  border-radius: 8px;
+}
+
+#main .news-container {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+#main .news-container h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+#main .news-container > div > div {
+  background-color: white;
+  border-radius: 8px;
 }
