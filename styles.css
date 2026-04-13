@@ -118,8 +118,8 @@ html, body {
   background-color: lightgray;
   padding: 0 20px 50px 20px;
   display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 10px;
+  grid-template-columns: 7fr 3fr;
+  gap: 20px;
 }
 
 #main .project-container h2 {
@@ -131,27 +131,56 @@ html, body {
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: repeat(auto-fit, 1fr);
-  gap: 10px;
+  gap: 15px;
 }
 
-#main .projects > div {
+#main .projects .card {
   background-color: white;
   min-height: 200px;
   border-radius: 8px;
+  border-left: 10px solid lightsalmon;
+  padding: 25px 15px;
+  display: grid;
+  grid-template-rows: 1fr min-content;
 }
 
-#main .news-container {
+#main .projects .icon {
+  text-align: right;
+}
+
+#main .news {
   display: grid;
-  grid-template-rows: 1fr 1fr;
+  grid-template-rows: 1fr min-content;
   gap: 20px;
 }
 
-#main .news-container h2 {
+#main .news h2 {
   font-size: 1.2rem;
   margin-bottom: 10px;
 }
 
-#main .news-container > div > div {
+#main .news .card {
   background-color: white;
   border-radius: 8px;
+  padding: 20px;
+}
+
+#main .news p + h3 {
+  border-top: 1px dashed #999999;
+  margin-top: 15px;
+  padding-top: 9px;
+}
+
+#main .news .trend {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+#main .news .icon {
+  grid-row: 1 / span 2;
+}
+
+#main .news .trend + div {
+  margin-top: 10px;
 }
