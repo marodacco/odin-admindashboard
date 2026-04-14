@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
+
 * {
   padding: 0;
   margin: 0;
@@ -6,6 +8,8 @@
 
 html, body {
   height: 100%;
+  font-family: 'Libre Baskerville', serif;
+  font-size: 16px;
 }
 
 #container {
@@ -20,14 +24,17 @@ html, body {
 #sidebar {
   grid-row: 1 / span 2;
   padding: 20px;
+  padding-left: 30px;
   background-color: turquoise;
   color: white;
   font-size: 20px;
-  line-height: 1.8;
+  font-weight: bold;
+  line-height: 2;
 }
 
 #sidebar h1 {
-  font-size: 32px;
+  font-size: 28px;
+  font-weight: bold;
 }
 
 #sidebar li {
@@ -39,17 +46,15 @@ html, body {
   text-decoration: none;
 }
 
-#sidebar .logo {
-  margin-bottom: 50px;
-}
-
 #sidebar ul {
   margin-bottom: 30px;
 }
 
 #sidebar .logo {
   display: grid;
-  grid-template-columns: 50px 1fr;
+  grid-template-columns: 43px 1fr;
+  align-items: center;
+  margin-bottom: 50px;
 }
 
 
@@ -183,4 +188,31 @@ html, body {
 
 #main .news .trend + div {
   margin-top: 10px;
+}
+
+
+/* logo, images */
+#sidebar ul svg {
+  fill: white;
+  width: 24px;
+  margin-left: 5px;
+  margin-right: 10px;
+  vertical-align: middle;
+  margin-bottom: 4px;
+}
+
+#sidebar .logomark {
+  display: grid;
+  grid-template-columns: 12px 12px;
+  grid-template-rows: 12px 12px;
+  gap: 2px;
+}
+
+#sidebar .logomark > div {
+  background-color: white;
+}
+
+#sidebar .logomark > div:nth-child(1),
+#sidebar .logomark > div:nth-child(4) {
+  background-color: lightsalmon;
 }
