@@ -77,6 +77,7 @@ html, body {
 #header .search input {
   padding: 0.5em;
   height: 2rem;
+  width: 90%;
   background-color: lightgrey;
   border: none;
   border-radius: 1rem;
@@ -110,18 +111,23 @@ html, body {
   text-align: right;
 }
 
-#header .buttons button {
+#header .buttons a {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: smaller;
+  font-weight: bold;
+  text-align: center;
   background-color: turquoise;
   color: white;
   border: none;
-  width: 5rem;
+  width: 6rem;
   padding: 8px;
   border-radius: 2.5rem;
-  margin-right: 15px;
-  font-weight: bold;
+  margin-right: 12px;
+  
 }
 
-#header .buttons button:last-of-type {
+#header .buttons a:last-of-type {
   margin-right: 0;
 }
 
@@ -226,6 +232,11 @@ html, body {
 #sidebar .logomark > div:nth-child(1),
 #sidebar .logomark > div:nth-child(4) {
   background-color: lightsalmon;
+}
+
+#header a {
+  text-decoration: none;
+  color: black;
 }
 
 #header .search svg {
